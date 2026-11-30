@@ -1,5 +1,5 @@
 {
-	"ytDlp": {"version": "2026.10.21", "sha256": "b7af77f686e95f7845ce8d09d21957718febb8b48b30555adb9dd2292ad7bf14"},
+	"ytDlp": {"version": "2026.11.23", "sha256": "e8665ed64d6b9172773e812f891fb707a0cb1ee8d9ef4fc1acb00cabee4c5256"},
 	"urls": [
 		{"url": "http://www.youtube.com/NASAgovVideo/videos", "extractor": "YoutubeTab"},
 		{"url": "http://www.youtube.com/embed/_xDOZElKyNU?list=PLsyOSbh5bs16vubvKePAQ1x3PhKavfBIl", "extractor": "YoutubePlaylist"},
