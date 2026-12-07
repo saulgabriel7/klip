@@ -1,5 +1,5 @@
 {
-	"ytDlp": {"version": "2026.10.21", "sha256": "b7af77f686e95f7845ce8d09d21957718febb8b48b30555adb9dd2292ad7bf14"},
+	"ytDlp": {"version": "2026.12.06", "sha256": "72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d"},
 	"urls": [
 		{"url": "http://www.youtube.com/NASAgovVideo/videos", "extractor": "YoutubeTab"},
 		{"url": "http://www.youtube.com/embed/_xDOZElKyNU?list=PLsyOSbh5bs16vubvKePAQ1x3PhKavfBIl", "extractor": "YoutubePlaylist"},
@@ -27,6 +27,7 @@
 		{"url": "https://www.youtube.com/@99percentinvisiblepodcast/podcasts", "extractor": "YoutubeTab"},
 		{"url": "https://www.youtube.com/@AHimitsu/releases", "extractor": "YoutubeTab"},
 		{"url": "https://www.youtube.com/@NotJustBikes/shorts", "extractor": "YoutubeTab"},
+		{"url": "https://www.youtube.com/@TeamCoco/playlists", "extractor": "YoutubeTab"},
 		{"url": "https://www.youtube.com/@sbcitygov/streams", "extractor": "YoutubeTab"},
 		{"url": "https://www.youtube.com/TheYoungTurks/live", "extractor": "YoutubeTab"},
 		{"url": "https://www.youtube.com/c/3blue1brown/playlists?view=50&sort=dd&shelf_id=3", "extractor": "YoutubeTab"},
