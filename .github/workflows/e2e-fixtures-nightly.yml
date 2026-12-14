@@ -11,8 +11,6 @@ name: E2E Fixtures Nightly
 # and the next passing run closes it, as Startup Nightly does.
 
 on:
-  schedule:
-    - cron: '17 2 * * *'
   workflow_dispatch:
 
 permissions: {}

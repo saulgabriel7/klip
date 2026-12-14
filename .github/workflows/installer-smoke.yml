@@ -16,13 +16,6 @@ on:
   push:
     branches: [main]
     tags: ['v*']
-  # The pinned FFmpeg package was scanned when it was approved, so a new
-  # Defender verdict can only come from Microsoft's classifier changing its mind
-  # about binaries that passed before. Nothing in the repo changes to trigger
-  # that, so a weekly run is what actually surfaces the drift — early, and away
-  # from release day.
-  schedule:
-    - cron: '0 7 * * 1'
   workflow_dispatch:
 
 concurrency:

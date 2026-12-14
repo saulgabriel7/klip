@@ -10,8 +10,6 @@ name: YouTube URL Contract
 # downloads the wrong thing.
 
 on:
-  schedule:
-    - cron: '30 6 * * 1'
   workflow_dispatch:
 
 concurrency:

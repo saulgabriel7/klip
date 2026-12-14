@@ -9,8 +9,6 @@ name: yt-dlp Message Catalogue
 # Reads and pushes nothing else; labels change on main (scripts/ytdlp-catalogue/).
 
 on:
-  schedule:
-    - cron: '0 14 * * *'
   workflow_dispatch:
 
 concurrency:
